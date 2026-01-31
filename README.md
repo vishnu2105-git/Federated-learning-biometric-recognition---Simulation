@@ -409,3 +409,8 @@ This project is intended for **educational and research purposes**.
 
 ---
 
+```
+🙌 Author
+Vishnu Vardhan
+B.Tech Student | AI & Full Stack Developer |
+```
